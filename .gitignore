@@ -1,0 +1,8 @@
+train/
+test/
+valid/
+yolo_env/
+runs/
+yolov8s.pt
+__pycache__/
+*.cache
